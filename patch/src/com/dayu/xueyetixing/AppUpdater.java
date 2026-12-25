@@ -622,11 +622,11 @@ public final class AppUpdater {
     }
 
     private static void notifyAvailable(Context context, UpdatePolicy.Release release) {
-        notify(context, NOTICE_UPDATE, ACTION_SHOW_UPDATE, "大肥鱼提醒 " + release.version + " 可用", "点按查看并下载更新");
+        notify(context, NOTICE_UPDATE, ACTION_SHOW_UPDATE, "有新版本 " + release.version, "点此下载更新，喵～");
     }
 
     private static void notifyReady(Context context, UpdatePolicy.Release release) {
-        notify(context, NOTICE_READY, ACTION_INSTALL_UPDATE, "大肥鱼提醒 " + release.version + " 更新已下载", "点按安装新版本");
+        notify(context, NOTICE_READY, ACTION_INSTALL_UPDATE, "更新包已下载", "点此安装新版本，喵～");
     }
 
     private static void notify(Context context, int id, String action, String title, String text) {
