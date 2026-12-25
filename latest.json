@@ -2,7 +2,7 @@
   "tag": "v1.4-code34",
   "versionName": "1.4",
   "versionCode": 34,
-  "sha256": "13fc26897567b40916e1031409ddba478114bde52ccfddb0227ff69c11554be0",
+  "sha256": "351c37c1e896ee741ec52339e57315f4341975ec01cc665e37498faeb7edabcf",
   "bytes": 24542562,
   "apk": "https://github.com/gg18228392653-sudo/fatfish-reminder/releases/download/v1.4-code34/fatfish-reminder.apk",
   "notes": "大肥鱼提醒 1.4\n\n- 新增 GitHub 更新检测及更新通知。\n- 更新包完成校验后交由 Android 系统安装器安装。\n- 改进 WakeUp 教务课表的教师、地点识别与重复课程合并。\n- 按手机可用屏幕高度自适应课程表。\n",
