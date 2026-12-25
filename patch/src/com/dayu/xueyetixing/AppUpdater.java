@@ -65,7 +65,7 @@ public final class AppUpdater {
     static final String OWNER = UpdatePolicy.OWNER;
     static final String REPOSITORY = UpdatePolicy.REPOSITORY;
     static final String APK_NAME = UpdatePolicy.APK_NAME;
-    static final String RELEASES_URL = "https://" + OWNER + ".github.io/" + REPOSITORY + "/latest.json";
+    static final String RELEASES_URL = UpdatePolicy.RELEASES_URL;
     static final String ACTION_SHOW_UPDATE = "com.dayu.xueyetixing.UPDATE_AVAILABLE";
     static final String ACTION_INSTALL_UPDATE = "com.dayu.xueyetixing.INSTALL_UPDATE";
     private static final String PREFS = "app_updates";
