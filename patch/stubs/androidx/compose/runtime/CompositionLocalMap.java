@@ -1,0 +1,1 @@
+package androidx.compose.runtime;public interface CompositionLocalMap{Object get(CompositionLocal<?> local);}

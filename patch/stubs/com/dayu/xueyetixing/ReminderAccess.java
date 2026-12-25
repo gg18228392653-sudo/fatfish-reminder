@@ -1,0 +1,1 @@
+package com.dayu.xueyetixing; public final class ReminderAccess { public boolean getNotifications(){return false;} public boolean getExactAlarm(){return false;} public boolean getBatteryExempt(){return false;} }

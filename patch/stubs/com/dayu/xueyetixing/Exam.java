@@ -1,0 +1,1 @@
+package com.dayu.xueyetixing; import java.time.*; public final class Exam { public Exam(String i,String n,LocalDate d,boolean s){} public String getId(){return null;} public String getName(){return null;} public LocalDate getDate(){return null;} public boolean getSample(){return false;} }

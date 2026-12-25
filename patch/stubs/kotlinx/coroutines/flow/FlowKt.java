@@ -1,0 +1,1 @@
+package kotlinx.coroutines.flow;import kotlin.coroutines.Continuation;public class FlowKt {public static <T>Object first(Flow<? extends T> flow,Continuation<? super T> c){return null;}}

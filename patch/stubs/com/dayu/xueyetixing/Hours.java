@@ -1,0 +1,1 @@
+package com.dayu.xueyetixing; import java.time.*; public final class Hours { public Hours(LocalTime s,LocalTime e){} public LocalTime getStart(){return null;} public LocalTime getEnd(){return null;} }

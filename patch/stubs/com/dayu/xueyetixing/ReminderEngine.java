@@ -1,0 +1,1 @@
+package com.dayu.xueyetixing;import android.content.Context;public final class ReminderEngine {public static final ReminderEngine INSTANCE=new ReminderEngine();public void refresh(Context c){} public void scheduleTest(Context c){} public void onReceive(Context c, android.content.Intent i, android.content.BroadcastReceiver.PendingResult p){}}

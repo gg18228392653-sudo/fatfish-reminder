@@ -1,0 +1,1 @@
+package com.dayu.xueyetixing; public enum ThemeMode { DARK,LIGHT,SYSTEM; public String getLabel(){return name();} }

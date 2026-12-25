@@ -1,0 +1,1 @@
+package kotlin.coroutines; public class EmptyCoroutineContext implements CoroutineContext {public static final EmptyCoroutineContext INSTANCE=new EmptyCoroutineContext();}

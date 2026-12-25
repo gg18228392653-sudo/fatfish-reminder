@@ -1,0 +1,1 @@
+package androidx.compose.ui.draw;import androidx.compose.ui.Modifier;import androidx.compose.ui.graphics.drawscope.DrawScope;import kotlin.Unit;import kotlin.jvm.functions.Function1;public final class DrawModifierKt{public static Modifier drawBehind(Modifier m,Function1<DrawScope,Unit> f){return m;}}

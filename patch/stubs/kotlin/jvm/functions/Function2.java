@@ -1,0 +1,1 @@
+package kotlin.jvm.functions;public interface Function2<P,Q,R>{R invoke(P p,Q q);}

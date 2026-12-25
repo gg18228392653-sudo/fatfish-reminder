@@ -1,0 +1,1 @@
+package com.dayu.xueyetixing; import java.time.*; import java.util.*; public final class Timing { public Timing(LocalTime t,Set<DayOfWeek>d,boolean e){} public LocalTime getTime(){return null;} public Set<DayOfWeek> getDays(){return null;} public boolean getEnabled(){return false;} }
