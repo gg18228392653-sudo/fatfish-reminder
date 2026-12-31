@@ -1,9 +1,9 @@
 {
-  "tag": "v2.1.4-code81",
-  "versionName": "2.1.4",
-  "versionCode": 81,
-  "sha256": "6631b35b473a9c24553935721d140f44f7488667d5099cffadd9e2deb7f95d26",
+  "tag": "v2.1.5-code82",
+  "versionName": "2.1.5",
+  "versionCode": 82,
+  "sha256": "13cf9987ee91bd712967f78edc8efd76e09022d1078268578c5a2eaf3b0f0864",
   "bytes": 24946923,
-  "apk": "https://github.com/gg18228392653-sudo/fatfish-reminder/releases/download/v2.1.4-code81/fatfish-reminder.apk",
-  "notes": "大肥鱼提醒 2.1.4\n\n- 桌面小部件无课时改为显示“今天没课啦~(¯▽¯~)~”和“轻触查看待办”，当天没有排课以及当天课程已结束两种无课状态使用同一文案。\n- 悬浮大肥鱼的气泡框缩小，宽度、内边距、圆角和字号随头像档位一起变化；气泡文字自动换行并完整显示，不再限制三行或省略末尾，超长内容可在气泡内滚动查看。\n"
+  "apk": "https://github.com/gg18228392653-sudo/fatfish-reminder/releases/download/v2.1.5-code82/fatfish-reminder.apk",
+  "notes": "大肥鱼提醒 2.1.5\n\n- 悬浮气泡进一步缩小：气泡内文字默认由 12sp 调到 10sp，四档均按比例缩小；左右内边距减到 5dp、上下内边距减到 3dp，并去掉字体默认上下留白；圆角、阴影、与头像的间距和最大宽度同步收紧，文字继续自动换行并完整显示。\n"
 }
