@@ -1,6 +1,6 @@
 {
-    "versionName": "2.0.10",
-    "versionCode": 73,
+    "versionName": "2.0.11",
+    "versionCode": 74,
     "repository": "gg18228392653-sudo/fatfish-reminder",
     "baseApk": "baseline/base-local.apk"
 }
