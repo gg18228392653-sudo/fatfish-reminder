@@ -1,9 +1,9 @@
 {
-  "tag": "v2.1.5-code82",
-  "versionName": "2.1.5",
-  "versionCode": 82,
-  "sha256": "13cf9987ee91bd712967f78edc8efd76e09022d1078268578c5a2eaf3b0f0864",
-  "bytes": 24946923,
-  "apk": "https://github.com/gg18228392653-sudo/fatfish-reminder/releases/download/v2.1.5-code82/fatfish-reminder.apk",
-  "notes": "大肥鱼提醒 2.1.5\n\n- 悬浮气泡进一步缩小：气泡内文字默认由 12sp 调到 10sp，四档均按比例缩小；左右内边距减到 5dp、上下内边距减到 3dp，并去掉字体默认上下留白；圆角、阴影、与头像的间距和最大宽度同步收紧，文字继续自动换行并完整显示。\n"
+  "tag": "v2.1.6-code83",
+  "versionName": "2.1.6",
+  "versionCode": 83,
+  "sha256": "7bde344068c94fb31fe8b406c82c41d966fa42654221dda1de5b591cd527fee8",
+  "bytes": 24951019,
+  "apk": "https://github.com/gg18228392653-sudo/fatfish-reminder/releases/download/v2.1.6-code83/fatfish-reminder.apk",
+  "notes": "大肥鱼提醒 2.1.6\n\n- 连接测试的连接超时从 15 秒缩短为 7.5 秒；模型列表测试总时限为 12.5 秒，模型聊天测试总时限为 45 秒。模型测试失败后直接返回原因，超时会结束本次测试并释放后续测试入口。\n- AI 设置中的连接测试在独立后台运行。测试期间可关闭设置页、返回聊天、编辑或保存配置、切换模式，重新打开设置可查看测试状态和结果。结果标明测试的接口与模型，关闭设置页后以系统提示反馈。\n- 兼容结构化响应模式返回空回复的接口：移除不兼容的响应格式参数后再获取一次回复；保留原有参数兼容处理。连接失败、连接中断、域名解析、HTTPS 和超时错误分别显示。\n"
 }
